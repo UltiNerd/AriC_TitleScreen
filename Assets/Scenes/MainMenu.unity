@@ -15,21 +15,21 @@ RenderSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 10
   m_Fog: 1
-  m_FogColor: {r: 0, g: 0, b: 0, a: 1}
-  m_FogMode: 3
-  m_FogDensity: 0.311
+  m_FogColor: {r: 0.14509805, g: 0, b: 0, a: 1}
+  m_FogMode: 2
+  m_FogDensity: 0.378
   m_LinearFogStart: 5
   m_LinearFogEnd: 300
-  m_AmbientSkyColor: {r: 0.212, g: 0.227, b: 0.259, a: 1}
+  m_AmbientSkyColor: {r: 3.4716983, g: 0, b: 0.059992954, a: 1}
   m_AmbientEquatorColor: {r: 0.114, g: 0.125, b: 0.133, a: 1}
   m_AmbientGroundColor: {r: 0.047, g: 0.043, b: 0.035, a: 1}
-  m_AmbientIntensity: 1
-  m_AmbientMode: 0
+  m_AmbientIntensity: 2.44
+  m_AmbientMode: 3
   m_SubtractiveShadowColor: {r: 0.4056604, g: 0.4056604, b: 0.4056604, a: 1}
   m_SkyboxMaterial: {fileID: 10304, guid: 0000000000000000f000000000000000, type: 0}
-  m_HaloStrength: 0.5
+  m_HaloStrength: 0.19
   m_FlareStrength: 1
-  m_FlareFadeSpeed: 3
+  m_FlareFadeSpeed: 5
   m_HaloTexture: {fileID: 0}
   m_SpotCookie: {fileID: 10001, guid: 0000000000000000e000000000000000, type: 0}
   m_DefaultReflectionMode: 0
@@ -830,7 +830,7 @@ Transform:
   m_GameObject: {fileID: 516756507}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.54999995, y: -2.29, z: 0}
+  m_LocalPosition: {x: 0.521, y: -1.862, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1725,7 +1725,7 @@ RectTransform:
   m_GameObject: {fileID: 1536825767}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: -910}
-  m_LocalScale: {x: 0.019638507, y: 0.020397315, z: 0.019890117}
+  m_LocalScale: {x: 0.021199767, y: 0.0220189, z: 0.02147138}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 285569283}
@@ -11746,7 +11746,7 @@ Light:
   serializedVersion: 12
   m_Type: 2
   m_Color: {r: 1, g: 0, b: 0.2734213, a: 1}
-  m_Intensity: 3.99
+  m_Intensity: 1.43
   m_Range: 2.4
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -13492,13 +13492,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2720470071558246656}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.6898051, y: 0.15546367, z: 0.15546367, w: 0.6898051}
-  m_LocalPosition: {x: 1.2905, y: -1.64, z: -1.3889}
+  m_LocalRotation: {x: -0.6930363, y: 0.14035924, z: 0.14035924, w: 0.6930363}
+  m_LocalPosition: {x: 1.265, y: -1.6400001, z: -1.2601824}
   m_LocalScale: {x: 100, y: 100, z: 100}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 8131804462554950261}
-  m_LocalEulerAnglesHint: {x: -90, y: 0, z: 25.401}
+  m_LocalEulerAnglesHint: {x: -90, y: 0, z: 22.898}
 --- !u!114 &3571840128445491667
 MonoBehaviour:
   m_ObjectHideFlags: 0
