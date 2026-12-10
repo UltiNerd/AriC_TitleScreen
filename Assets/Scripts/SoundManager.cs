@@ -10,13 +10,13 @@ public class SoundManager : MonoBehaviour
 
     public void Start()
     {
-        DontDestroyOnLoad(volumeSlider);
+        if (volumeSlider != null)
+        {
+            volumeSlider.value = AudioListener.volume;
+        }
     }
     public void ChangeVolume()
     {
         AudioListener.volume = volumeSlider.value;
-        
     }
-
-    
 }
