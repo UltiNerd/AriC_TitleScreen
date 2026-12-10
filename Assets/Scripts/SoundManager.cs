@@ -8,9 +8,15 @@ public class SoundManager : MonoBehaviour
 {
     [SerializeField] Slider volumeSlider;
 
+    public void Start()
+    {
+        DontDestroyOnLoad(volumeSlider);
+    }
     public void ChangeVolume()
     {
-        AudioListener.volume = volumeSlider.value; 
-
+        AudioListener.volume = volumeSlider.value;
+        
     }
+
+    
 }

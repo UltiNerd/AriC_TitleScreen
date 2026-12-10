@@ -15,7 +15,7 @@ public class Buttons : MonoBehaviour
     public void StartGame()
     {
         cameraSoundSource.PlayOneShot(buttonClickSound);
-        SceneManager.LoadScene("Gameplay");
+        SceneManager.LoadScene("Credits");
     }
 
     public void OpenSettings()
