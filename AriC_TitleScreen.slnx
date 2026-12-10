@@ -1,4 +1,7 @@
 ﻿<Solution>
+  <Project Path="ColbyO.CardioSim.csproj" />
   <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="ColbyO.CardioSim.Editor.csproj" />
   <Project Path="Assembly-CSharp-Editor.csproj" />
+  <Project Path="ColbyO.CardioSim.Example.csproj" />
 </Solution>
